@@ -66,7 +66,7 @@ const Show = () => {
                     <div className="flex justify-center mt-16">
                         <button
                             onClick={() => setVisibleCards(products.length)}
-                            className="w-[176px] h-[55px] border border-[#4E5669] rounded-xl text-lg font-normal text-[#222631] hover:bg-black hover:text-white duration-300"
+                            className="w-[176.1px] h-[55.1px] border border-[#4E5669] rounded-xl text-lg font-normal text-[#222631] hover:bg-black hover:text-white duration-300"
                         >
                             View more
                         </button>

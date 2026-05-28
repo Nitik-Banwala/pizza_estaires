@@ -78,7 +78,6 @@ export default function Footer() {
                         </ul>
                     </div>
 
-                    {/* Réseaux Sociaux */}
                     <div>
                         <h3 className="text-2x leading-[140%] font-semibold text-black mb-7.5">
                             Réseaux Sociaux
@@ -99,12 +98,10 @@ export default function Footer() {
                 </div>
             </div>
 
-            {/* Bottom Bar */}
             <div className="max-w-360 mx-auto pt-25 pb-9 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5 sm:gap-0">
                 <p className="text-lg font-normal text-black m-0">
                     Pizza Estaires: &nbsp; Adresse, téléphone, VAT, SIREN
                 </p>
-
                 <nav className="flex flex-wrap items-center gap-8">
                     {[
                         { label: "CGU", href: "#" },

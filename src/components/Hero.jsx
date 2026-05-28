@@ -73,14 +73,11 @@ const Hero = () => {
     return (
         <div>
             <div className="max-w-360 mx-auto px-4 pt-50 flex flex-col lg:flex-row gap-10">
-
-                {/* Mobile: Filter toggle button */}
                 <div className="lg:hidden flex justify-between items-center">
                     <h1 className="text-[56px] font-medium leading-[130%]">Our Products</h1>
                     <button
                         onClick={() => setFilterOpen(!filterOpen)}
-                        className="flex items-center gap-2 border rounded-xl px-4 py-2 text-sm font-medium"
-                    >
+                        className="flex items-center gap-2 border rounded-xl px-4 py-2 text-sm font-medium">
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                             <line x1="4" y1="6" x2="20" y2="6" />
                             <line x1="8" y1="12" x2="20" y2="12" />
@@ -89,8 +86,6 @@ const Hero = () => {
                         Filters
                     </button>
                 </div>
-
-                {/* Sidebar Filter */}
                 <div className={`max-w-[250.1px] w-full lg:block ${filterOpen ? "block" : "hidden"}`}>
                     <h3 className="text-xl font-bold text-gray-900 mb-4">
                         Product Type
@@ -98,7 +93,7 @@ const Hero = () => {
                     <div className="flex flex-wrap gap-2.5 mb-3">
                         <button
                             onClick={() => setActiveTag("All")}
-                            className={`px-[18px] py-[7px] rounded-full border-[1.5px] text-sm font-medium transition-all
+                            className={`px-[18.1px] py-[7.1px] rounded-full border-[1.5px] text-sm font-medium transition-all
                                 ${activeTag === "All" ? "bg-[#657084] border-[#3d3d3d] text-white" : "border-gray-300 text-gray-800 hover:border-gray-500"}`}
                         >
                             All
@@ -107,7 +102,7 @@ const Hero = () => {
                             <button
                                 key={cat}
                                 onClick={() => { setActiveTag(cat); updateURL(search, 1, cat); }}
-                                className={`px-[18px] py-[7px] rounded-full border-[1.5px] text-sm font-medium transition-all ${activeTag === cat
+                                className={`px-[18.1px] py-[7.1px] rounded-full border-[1.5px] text-sm font-medium transition-all ${activeTag === cat
                                     ? "bg-[#657084] border-[#657084] text-white"
                                     : "border-gray-300 text-[#657084] hover:border-[#657084]"}`}
                             >
@@ -118,36 +113,18 @@ const Hero = () => {
                     {categories.length > 5 && (
                         <button
                             onClick={() => setShowAll(!showAll)}
-                            className="text-sm underline text-black mb-8"
-                        >
+                            className="text-sm underline text-black mb-8">
                             {showAll ? "Show Less" : "Show More"}
                         </button>
                     )}
                     <h3 className="text-xl font-bold text-gray-900 mb-4">Price Range</h3>
-                    <div className="relative h-[30px] my-5">
-                        <div className="absolute top-1/2 -translate-y-1/2 left-0 right-0 h-[5px] bg-gray-200 rounded-full" />
-                        <div
-                            className="absolute top-1/2 -translate-y-1/2 h-[5px] bg-[#555] rounded-full"
-                            style={{ left: `${minPct}%`, width: `${maxPct - minPct}%` }}
-                        />
-                        <input
-                            type="range" min={MIN} max={MAX} value={minVal} onChange={handleMin}
-                            className="absolute w-full h-full opacity-0 cursor-pointer"
-                            style={{ zIndex: minVal > MAX - 10 ? 5 : 3 }}
-                        />
-                        <input
-                            type="range" min={MIN} max={MAX} value={maxVal} onChange={handleMax}
-                            className="absolute w-full h-full opacity-0 cursor-pointer"
-                            style={{ zIndex: 4 }}
-                        />
-                        <div
-                            className="absolute top-1/2 -translate-x-1/2 -translate-y-1/2 w-[22px] h-[22px] bg-white border-2 border-gray-400 rounded-[4px] shadow pointer-events-none"
-                            style={{ left: `${minPct}%` }}
-                        />
-                        <div
-                            className="absolute top-1/2 -translate-x-1/2 -translate-y-1/2 w-[22px] h-[22px] bg-white border-2 border-gray-400 rounded-[4px] shadow pointer-events-none"
-                            style={{ left: `${maxPct}%` }}
-                        />
+                    <div className="relative h-[30.1px] my-5">
+                        <div className="absolute top-1/2 -translate-y-1/2 left-0 right-0 h-[5.1px] bg-gray-200 rounded-full" />
+                        <div className="absolute top-1/2 -translate-y-1/2 h-[5.1px] bg-[#555] rounded-full" style={{ left: `${minPct}%`, width: `${maxPct - minPct}%` }} />
+                        <input type="range" min={MIN} max={MAX} value={minVal} onChange={handleMin} className="absolute w-full h-full opacity-0 cursor-pointer" style={{ zIndex: minVal > MAX - 10 ? 5 : 3 }} />
+                        <input type="range" min={MIN} max={MAX} value={maxVal} onChange={handleMax} className="absolute w-full h-full opacity-0 cursor-pointer" style={{ zIndex: 4 }} />
+                        <div className="absolute top-1/2 -translate-x-1/2 -translate-y-1/2 w-[22.1px] h-[22.1px] bg-white border-2 border-gray-400 rounded-[4.1px] shadow pointer-events-none" style={{ left: `${minPct}%` }} />
+                        <div className="absolute top-1/2 -translate-x-1/2 -translate-y-1/2 w-[22.wpx] h-[22.1px] bg-white border-2 border-gray-400 rounded-[4.1px] shadow pointer-events-none" style={{ left: `${maxPct}%` }} />
                     </div>
                     <p className="text-sm text-gray-400 mb-2.5 mt-1.5">From</p>
                     <div className="flex items-center gap-2.5">
@@ -163,9 +140,7 @@ const Hero = () => {
                     </div>
                 </div>
 
-                {/* Main Content */}
                 <div className="max-w-278 w-full">
-                    {/* Desktop title */}
                     <h1 className="hidden lg:block text-[56px] font-medium leading-[130%]">
                         Our Products
                     </h1>
@@ -188,7 +163,6 @@ const Hero = () => {
                         </div>
                     </div>
 
-                    {/* Product Grid */}
                     <div className="flex flex-wrap gap-5 mt-2 justify-center">
                         {currentProducts.map((item) => (
                             <div
@@ -221,8 +195,6 @@ const Hero = () => {
                             </div>
                         ))}
                     </div>
-
-                    {/* Pagination */}
                     <div className="flex justify-center items-center gap-5 mt-10">
                         <button
                             disabled={page === 1}
@@ -232,11 +204,7 @@ const Hero = () => {
                             Prev
                         </button>
                         <p>{page} / {totalPages}</p>
-                        <button
-                            disabled={page === totalPages}
-                            onClick={() => updateURL(search, page + 1)}
-                            className="px-5 py-2 bg-black text-white rounded-xl disabled:opacity-50"
-                        >
+                        <button disabled={page === totalPages} onClick={() => updateURL(search, page + 1)} className="px-5 py-2 bg-black text-white rounded-xl disabled:opacity-50">
                             Next
                         </button>
                     </div>
